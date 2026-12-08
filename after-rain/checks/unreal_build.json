@@ -1,0 +1,10 @@
+{
+  "engine": "5.8.4-58902052+++UE5+Release-5.8",
+  "level": "/Game/MeridianAfterRain/Maps/L_AfterRain",
+  "sequence": "/Game/MeridianAfterRain/Cinema/LS_AfterRain.LS_AfterRain",
+  "frames": 1440,
+  "cuts": 3,
+  "sound_seconds": 60.0,
+  "verified_camera_prim": "/Meridian/_01___Glassworks_arcade/_01___Glassworks_arcade",
+  "axis_error_cm": 0.0
+}

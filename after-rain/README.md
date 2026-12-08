@@ -34,7 +34,9 @@ The sampler downloads only the notes needed for the score from a pinned Git revi
 
 ## Unreal Engine
 
-The [Unreal project package](https://github.com/MixonUP/tideworks/releases/download/v2.0.0/AfterRain-Unreal5.8.zip) includes the OpenUSD environment, native water material builders, shot and audio data, and an editor build script. Open the `.uproject` in UE 5.8 or use its included PowerShell launcher. It writes its local engine version, level and sequence receipts after a successful native build.
+The [Unreal 5.8.4 project](https://github.com/MixonUP/tideworks/releases/download/v2.1.0/AfterRain-Unreal5.8.4.zip) builds the native map, materials, lights, three-camera Level Sequence and stereo soundtrack from the included OpenUSD stage. Open `AfterRain.uproject` or run `./BuildAfterRain.ps1 -Proof` in PowerShell on Windows to build the map and render the waterline still. Run `./BuildAfterRain.ps1 -Film` to render all 1,440 frames.
+
+The [Unreal edition](https://mixonup.github.io/tideworks/#unreal) was rendered on an RTX 4090 at 1920 × 1080 with Lumen hardware ray tracing, Virtual Shadow Maps and Single Layer Water. Four temporal samples per output frame resolved the wheel in motion. The complete export decodes to 1,440 moving frames and 60 seconds of stereo audio. [Native level and sequence](checks/unreal_build.json) · [Movie verification](checks/unreal_film.json) · [Cut verification](checks/unreal_picture.json).
 
 The stage uses metres, Z-up and 24 time codes per second. It contains 1,194 mesh prims. The portable scene check resolves all 34 external asset dependencies. A separate comparison checks the world position, optical axis and lens-to-sensor ratio of the USD camera against Blender at each of the 1,440 frames. [Stage receipt](checks/stage_check.json) · [Camera comparison](checks/usd_optics.json)
 

@@ -1,0 +1,11 @@
+{
+  "engine": "5.8.4-58902052+++UE5+Release-5.8",
+  "fresh_build": true,
+  "native_camera_cuts": 3,
+  "native_proof_frame": 548,
+  "image_size": [
+    1920,
+    1080
+  ],
+  "mean_absolute_rgb_difference_fraction": 0.0005948
+}

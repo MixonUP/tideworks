@@ -1,7 +1,7 @@
 """Layer Unreal's native water replacements over the USD without altering the exchange stage."""
 from pathlib import Path
 import json
-from pxr import Sdf, Usd, UsdGeom, UsdUtils, UsdShade
+from pxr import Sdf, Usd, UsdGeom, UsdUtils, UsdShade, UsdLux
 p=Path(__file__).resolve().parents[1]/'Unreal/Content/AfterRainSource'
 layer=Sdf.Layer.CreateAnonymous('AfterRain.usda')
 layer.subLayerPaths=['AfterRain.usdc']
@@ -16,6 +16,14 @@ for prim in s.Traverse():
     if prim.GetName().startswith(('Canal___free_surface','Rain___continuous_standing_level')) and prim.GetParent().GetPath().pathString=='/Meridian':
         UsdGeom.Imageable(prim).MakeInvisible();found.append(str(prim.GetPath()))
 assert len(found)==2,found
+lights=[]
+for prim in list(s.Traverse()):
+    if prim.HasAPI(UsdLux.LightAPI):
+        if prim.IsA(UsdLux.SphereLight):
+            p3=UsdGeom.XformCache(1).GetLocalToWorldTransform(prim).ExtractTranslation()
+            lights.append({'name':prim.GetName(),'position':list(p3)})
+        prim.SetActive(False)
+(p/'practicals.json').write_text(json.dumps(lights,indent=2))
 s.GetRootLayer().Save()
 _,deps,missing=UsdUtils.ComputeAllDependencies(str(file));assert not missing,missing
 meta=json.loads((p/'stage_check.json').read_text())

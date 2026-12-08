@@ -29,8 +29,14 @@ The public film features **Glassworks Nocturne**, an original 24-bar piano piece
 | Download | Inside |
 | --- | --- |
 | [Editable Blender scene](https://github.com/MixonUP/tideworks/releases/download/v2.0.0/Meridian_After_Rain.blend) | Geometry, packed textures, lights, three cameras and the full timeline |
-| [Unreal Engine 5.8 project](https://github.com/MixonUP/tideworks/releases/download/v2.0.0/AfterRain-Unreal5.8.zip) | OpenUSD stage, editor build script, native water and Sequencer setup |
+| [Unreal Engine 5.8 project](https://github.com/MixonUP/tideworks/releases/download/v2.1.0/AfterRain-Unreal5.8.4.zip) | OpenUSD stage, editor build script, native water and Sequencer setup |
 | [Portfolio press kit](https://github.com/MixonUP/tideworks/releases/download/v2.0.0/AfterRain-Press.zip) | Two 4K stills, a 4∶5 poster, a 9∶16 excerpt and publication copy |
 | [Production scripts](after-rain/README.md) | Scene generation, surface acquisition, sound and final camera checks |
+
+## The Unreal Engine edition
+
+[![The brass tide wheel and brick quay in daylight, rendered in Unreal Engine](media/after-rain/unreal.jpg)](https://mixonup.github.io/tideworks/#unreal)
+
+The same three cameras follow Meridian Quay in daylight. A photographed sky lights the workshops. Hardware Lumen traces the quay and its tide wheel across a Single Layer Water surface. The native 60-second film includes the original score and harbour ambience. [Watch the Unreal edition](https://mixonup.github.io/tideworks/#unreal) · [Download the movie and project](https://github.com/MixonUP/tideworks/releases/tag/v2.1.0).
 
 The [first edition](https://mixonup.github.io/tideworks/first-edition.html) is the original thirteen-second approach to the instrument. The idea of a code-built city walk was inspired by [Magepunk City Walk](https://github.com/awesomeguy2323/magepunk-city-walk).
