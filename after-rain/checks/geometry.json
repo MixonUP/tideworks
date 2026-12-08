@@ -1,0 +1,26 @@
+{
+  "frames": 1440,
+  "checks": "Downward BVH casts on promenade and height above the canal for all camera poses",
+  "walk_samples": 456,
+  "min_walk_clearance_m": 1.464115858078003,
+  "max_walk_clearance_m": 1.5431722402572632,
+  "violations": [],
+  "shots": [
+    [
+      "01 | Glassworks arcade",
+      1,
+      456
+    ],
+    [
+      "02 | The waterline",
+      457,
+      936
+    ],
+    [
+      "03 | The tide observatory",
+      937,
+      1440
+    ]
+  ],
+  "canal_z_m": -1.275
+}

@@ -1,0 +1,24 @@
+{
+  "stage": "AfterRain.usdc",
+  "frames": 1440,
+  "fps": 24,
+  "meters_per_unit": 1.0,
+  "meshes": 1194,
+  "textures": 34,
+  "animated_roots": {
+    "Aerial post | outbound crossing": "/Meridian/Aerial_post___outbound_crossing",
+    "Shipwright | moored skiff": "/Meridian/Shipwright___moored_skiff",
+    "01 | Meridian rotor \u00b7 animated": "/Meridian/East_lock___complete_tide_instrument/_01___Meridian_rotor___animated"
+  },
+  "cameras": [
+    "/Meridian/_01___Glassworks_arcade/_01___Glassworks_arcade",
+    "/Meridian/_02___The_waterline/_02___The_waterline",
+    "/Meridian/_03___The_tide_observatory/_03___The_tide_observatory"
+  ],
+  "unresolved_assets": [],
+  "native_water_replacements": [
+    "/Meridian/Rain___continuous_standing_level",
+    "/Meridian/Canal___free_surface"
+  ],
+  "camera_motion_sampled": true
+}

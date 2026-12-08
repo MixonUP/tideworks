@@ -1,0 +1,8 @@
+{
+  "sampled_poses": 1440,
+  "max_position_error_m": 0.0,
+  "max_optical_axis_error_degrees": 1.4787793334710982e-06,
+  "max_lens_to_sensor_ratio_error": 4.139211273734844e-08,
+  "stage_up": "Z",
+  "stage_m_per_unit": 1.0
+}

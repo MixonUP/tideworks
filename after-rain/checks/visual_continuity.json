@@ -1,0 +1,63 @@
+{
+  "frames": 1440,
+  "resolution_for_adjacent_frame_comparison": [
+    192,
+    108
+  ],
+  "measure": "Mean absolute RGB change after area downsampling, range 0 to 1",
+  "planned_cut_frames": [
+    457,
+    937
+  ],
+  "largest_transitions": [
+    {
+      "entering_frame": 457,
+      "change": 0.16072
+    },
+    {
+      "entering_frame": 937,
+      "change": 0.16019
+    },
+    {
+      "entering_frame": 170,
+      "change": 0.02378
+    },
+    {
+      "entering_frame": 169,
+      "change": 0.02352
+    },
+    {
+      "entering_frame": 171,
+      "change": 0.02339
+    },
+    {
+      "entering_frame": 172,
+      "change": 0.02331
+    },
+    {
+      "entering_frame": 173,
+      "change": 0.02324
+    },
+    {
+      "entering_frame": 168,
+      "change": 0.02276
+    },
+    {
+      "entering_frame": 177,
+      "change": 0.02271
+    },
+    {
+      "entering_frame": 167,
+      "change": 0.02268
+    },
+    {
+      "entering_frame": 140,
+      "change": 0.0226
+    },
+    {
+      "entering_frame": 178,
+      "change": 0.02259
+    }
+  ],
+  "identical_adjacent_frames": 0
+}

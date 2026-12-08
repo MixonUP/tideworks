@@ -1,0 +1,9 @@
+{
+  "images": 40,
+  "all_images_packed": true,
+  "audio_packed": true,
+  "audio_frames": 1440,
+  "three_d_render": true,
+  "camera": "01 | Glassworks arcade",
+  "frames": 1440
+}

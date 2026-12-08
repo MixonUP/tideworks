@@ -1,0 +1,15 @@
+{
+  "frames": 1440,
+  "clearance_probe_rays": 11520,
+  "animated_geometry_step_frames": 8,
+  "near_probe_radius_m": 0.48,
+  "nearest_hit_m": null,
+  "min_headroom_to_ground_m": 1.464448094367981,
+  "min_camera_height_above_water_m": 0.9049999952316283,
+  "near_clip_violations": [],
+  "rotor": {
+    "closed_parts": 286,
+    "open_parts": 1,
+    "inward": 0
+  }
+}

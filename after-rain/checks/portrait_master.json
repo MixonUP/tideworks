@@ -1,0 +1,13 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "frames": 504,
+  "fps": 24,
+  "video_seconds": "21.000000",
+  "sound_seconds": "21.000000",
+  "stereo": 2,
+  "integrated_lufs": "-16.82",
+  "true_peak_dbtp": "-2.34",
+  "black_or_freeze_events": 0,
+  "bytes": 23775622
+}
