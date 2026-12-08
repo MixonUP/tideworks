@@ -1,0 +1,12 @@
+* text=auto
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.vtt text eol=lf
+*.blend binary
+*.jpg binary
+*.png binary
+*.webp binary
+*.mp4 binary
+*.wav binary
