@@ -1,0 +1,70 @@
+{
+  "frames": 1440,
+  "native_mrq_beauty_count": 1440,
+  "native_mrq_depth_count": 1440,
+  "files": {
+    "Meridian-After-Rain-UHD-422HQ.mov": {
+      "video": "prores",
+      "profile": "HQ",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": 24,
+      "video_seconds": 60,
+      "pixel_format": "yuv422p10le",
+      "channels": 2,
+      "audio_seconds": 60.0,
+      "bytes": 5374197620
+    },
+    "Tideworks-After-Rain-4K-10bit.mp4": {
+      "video": "hevc",
+      "profile": "Main 10",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": 24,
+      "video_seconds": 60,
+      "pixel_format": "yuv420p10le",
+      "channels": 2,
+      "audio_seconds": 60.0,
+      "bytes": 471252001
+    },
+    "After-Rain-UHD-Web.mp4": {
+      "video": "h264",
+      "profile": "High",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": 24,
+      "video_seconds": 60,
+      "pixel_format": "yuv420p",
+      "channels": 2,
+      "audio_seconds": 60.0,
+      "bytes": 85811074
+    }
+  },
+  "hevc_picture": {
+    "largest_cuts_zero_based": [
+      1080,
+      288,
+      624
+    ],
+    "identical_adjacent_frames": 0,
+    "min_mean_rgb_8bit": 30.120277777777776
+  },
+  "web_picture": {
+    "largest_cuts_zero_based": [
+      1080,
+      288,
+      624
+    ],
+    "identical_adjacent_frames": 0,
+    "min_mean_rgb_8bit": 30.254421296296297
+  },
+  "web_vs_hevc_mean_absolute_difference_at_160px": 0.002129754069837812,
+  "integrated_LUFS": -15.99,
+  "true_peak_dBTP": -1.56
+}

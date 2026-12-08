@@ -1,0 +1,32 @@
+body { background:#111a1b }
+.head.wrap {
+  display:grid; grid-template-columns:1.04fr .96fr; align-items:end;
+  gap:6vw; padding-block:clamp(35px,5vw,78px) 28px;
+}
+.head h1 {
+  margin:0; color:var(--paper); font:400 clamp(70px,9vw,140px)/.98 var(--serif);
+  letter-spacing:-.05em;
+}
+.head h1 em { font-weight:400; color:#d4ad81 }
+.head .series { color:var(--brass); margin:0 0 7px }
+.summary { max-width:45ch; padding-bottom:5px }
+.summary p { margin:0 0 10px }
+.summary span, .frames small { font:12px/1.4 "IBM Plex Mono",Consolas,monospace; color:var(--brass) }
+.screen video { display:block; width:100%; height:auto; max-height:80vh; background:#050908; aspect-ratio:16/9 }
+.screen figcaption, .rain-study figcaption {
+  display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+  padding:12px 0; border-bottom:1px solid var(--border); color:var(--mute); font-size:14px;
+}
+figcaption a { text-decoration:underline; text-underline-offset:3px }
+.frames { display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(12px,1.5vw,22px); margin-top:32px }
+.frames img { width:100%; height:auto; display:block }
+.frames a>span { display:flex; gap:10px; align-items:baseline; padding:10px 0; border-bottom:1px solid var(--border) }
+.frames a:hover { color:var(--brass) }
+@media(max-width:780px) {
+  .head.wrap { grid-template-columns:1fr; gap:17px }
+  .summary { max-width:54ch }
+  .frames { grid-template-columns:1fr 1fr }
+  .frames a>span { font-size:14px; gap:6px }
+  .screen video { max-height:none }
+  .screen figcaption,.rain-study figcaption { font-size:12px }
+}

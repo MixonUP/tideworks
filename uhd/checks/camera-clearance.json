@@ -1,0 +1,8 @@
+{
+  "frames": 1440,
+  "near_clip_tests": 12960,
+  "near_clip_radius_m": 0.16,
+  "ground_clearance_min_m": 0.30149540305137634,
+  "canal_clearance_min_m": 0.6549999952316283,
+  "violations": []
+}

@@ -1,0 +1,9 @@
+{
+  "clean_archive_render": true,
+  "frame": 120,
+  "tone_curve": "identical",
+  "camera": "identical",
+  "lighting": "identical",
+  "dry_wet_mean_abs_linear_in_paving": 0.12155263125896454,
+  "archive_wet_vs_full_sequence_mean_abs_linear_in_paving": 0.005438928492367268
+}

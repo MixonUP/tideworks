@@ -1,0 +1,19 @@
+{
+  "archive_bytes": 604178672,
+  "source_scans": 44,
+  "minimum_source_width": 4096,
+  "minimum_source_height": 4096,
+  "resolved_usd_files": 34,
+  "native_ue_material_bindings": 7,
+  "missing_external_files": 0,
+  "generated_images": {
+    "cloud_HDRI": [
+      8192,
+      4096
+    ],
+    "water_normal": [
+      4096,
+      4096
+    ]
+  }
+}

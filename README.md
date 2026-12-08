@@ -4,7 +4,13 @@
 
 **One minute on Meridian Quay after the rain.** A covered walk opens onto a canal where a brass tide wheel turns above its reflection. Beyond the bridge, the last aerial post of the evening crosses the observatory.
 
-**[Watch the film with sound ↗](https://mixonup.github.io/tideworks/)** · [Download the film](https://github.com/MixonUP/tideworks/releases/download/v2.0.0/Tideworks-After-Rain.mp4) · [Open the Blender scene](https://github.com/MixonUP/tideworks/releases/download/v2.0.0/Meridian_After_Rain.blend) · [Production release](https://github.com/MixonUP/tideworks/releases/tag/v2.0.0)
+**[Watch the 4K Unreal film ↗](https://mixonup.github.io/tideworks/uhd/)** · [Screen the original Cycles film](https://mixonup.github.io/tideworks/) · [Download the film](https://github.com/MixonUP/tideworks/releases/download/v2.0.0/Tideworks-After-Rain.mp4) · [Open the Blender scene](https://github.com/MixonUP/tideworks/releases/download/v2.0.0/Meridian_After_Rain.blend) · [Production release](https://github.com/MixonUP/tideworks/releases/tag/v2.0.0)
+
+## The 4K edition
+
+[![After Rain in native 4K. The tide wheel casts broken amber and green reflections on the canal.](uhd/media/water.jpg)](https://mixonup.github.io/tideworks/uhd/)
+
+A new low opening shot, scanned 8K paving, window light in the canal and a procedural cloud front. Four cameras follow the quay across 1,440 native 4K frames in Unreal Engine 5.8.4. [Watch the 4K film](https://mixonup.github.io/tideworks/uhd/) · [Download the 10-bit master and Unreal project](https://github.com/MixonUP/tideworks/releases/tag/v3.0.0) · [Read the production notes](uhd/README.md).
 
 ## Three views of the same harbour
 

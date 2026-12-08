@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>After Rain in 4K · Tideworks by MixonUP</title>
+<meta name="description" content="A minute on Meridian Quay after the shower. An original 4K Unreal Engine film by MixonUP.">
+<meta name="theme-color" content="#111a1b"><meta property="og:type" content="website"><meta property="og:title" content="After Rain · The 4K edition"><meta property="og:image" content="https://mixonup.github.io/tideworks/uhd/media/water.jpg">
+<link rel="icon" href="../media/mark.png"><link rel="stylesheet" href="../after-rain.css"><link rel="stylesheet" href="screening.css">
+</head><body>
+<header class="wrap"><a class="brand" href="../"><img src="../media/mark.png" alt="">MixonUP</a><nav aria-label="Project navigation"><a href="#surfaces">Material study</a><a href="https://github.com/MixonUP/tideworks/releases/tag/v3.0.0">Project files ↗</a></nav></header>
+<main>
+<section class="head wrap"><div><p class="series">Tideworks · Meridian Quay</p><h1>After <em>Rain</em></h1></div><div class="summary"><p>A shower has passed. The glassworks are still lit. Down on the canal, a tide wheel catches the last of the sky.</p><span>Unreal Engine 5.8.4 &nbsp;·&nbsp; UHD 4K &nbsp;·&nbsp; 01:00</span></div></section>
+<figure class="screen wrap" id="screen"><video id="film" width="3840" height="2160" controls preload="none" playsinline poster="media/water.jpg" aria-label="After Rain, 4K Unreal Engine film"><source src="media/film.mp4" type="video/mp4"><track kind="captions" src="sound.vtt" srclang="en" label="Sound descriptions"></video><figcaption><span>Meridian Quay, after the shower</span><a href="https://github.com/MixonUP/tideworks/releases/download/v3.0.0/Tideworks-After-Rain-4K-10bit.mp4">Download the 10-bit film ↓</a></figcaption></figure>
+<section class="wrap" aria-labelledby="chapters-title"><div class="intro"><h2 id="chapters-title">Along the quay.</h2><p>Select a frame to play its shot.</p></div>
+<div class="frames">
+<a href="media/film.mp4#t=0" data-time="0"><img src="media/setts.jpg" width="960" height="540" alt="The camera rides just above the wet porphyry setts."><span><small>00:00</small> The rain tracks</span></a>
+<a href="media/film.mp4#t=12" data-time="12"><img src="media/arcade.jpg" width="960" height="540" alt="Warm light from the glassworks falls through the arcade."><span><small>00:12</small> Under the glass</span></a>
+<a href="media/film.mp4#t=26" data-time="26"><img src="media/water.jpg" width="960" height="540" alt="The brass tide wheel and its reflection in the canal."><span><small>00:26</small> The waterline</span></a>
+<a href="media/film.mp4#t=45" data-time="45"><img src="media/skyline.jpg" width="960" height="540" alt="The mail airship crosses behind the observatory."><span><small>00:45</small> The last crossing</span></a>
+</div></section>
+<section class="wrap rain-study" id="surfaces" aria-labelledby="study-title"><div class="intro"><h2 id="study-title">Where the rain settles.</h2><p>Slide across one camera frame. The dry scan shows the stone crowns. In the wet version, a clear coat darkens the joints and standing water catches the workshop windows.</p></div>
+<figure><div class="compare" id="wipe"><img src="media/dry.jpg" width="1920" height="800" loading="lazy" alt="Dry scanned stone under the arcade"><img class="wet" src="media/wet.jpg" width="1920" height="800" loading="lazy" alt="The same stones with a wet coat and standing water"><span class="wet-label">After rain</span><span class="dry-label">Dry</span><span class="split" aria-hidden="true"><b>↔</b></span><input id="wetness" aria-label="Reveal wet paving" aria-valuetext="54 percent wet" type="range" min="0" max="100" value="54"></div>
+<figcaption><span>8K surface scan · matched camera, lighting and grade</span><a href="https://github.com/MixonUP/tideworks/tree/main/uhd">Read the production notes ↗</a></figcaption></figure></section>
+<section class="build"><div class="wrap"><div><h2>Inside the harbour.</h2><p>Four cameras share one editable environment. The skylight and reflected sky use the same cloud panorama. Two moving ripple fields carry the wheel across the water. In the final composite, scene depth keeps drifting mist behind the foreground ironwork.</p></div><div class="links"><a href="https://github.com/MixonUP/tideworks/releases/download/v3.0.0/AfterRain-UHD-Unreal-5.8.4.zip">Editable Unreal project <span>↓</span></a><a href="https://github.com/MixonUP/tideworks/releases/tag/v3.0.0">4K film and production stills <span>↗</span></a><a href="../">Earlier films and the original score <span>↗</span></a></div></div></section>
+</main><footer class="wrap"><span>MixonUP · Tideworks</span><a href="https://github.com/MixonUP/tideworks">GitHub ↗</a></footer>
+<script>
+const player=document.getElementById('film');
+document.querySelectorAll('[data-time]').forEach(link=>link.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  const time=Number(link.dataset.time);
+  if(player.readyState>=1)player.currentTime=time;
+  else player.addEventListener('loadedmetadata',()=>{player.currentTime=time},{once:true});
+  player.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+  player.focus({preventScroll:true});player.play().catch(()=>{});
+}));
+const range=document.getElementById('wetness');
+range.addEventListener('input',()=>{
+  document.getElementById('wipe').style.setProperty('--wet',range.value+'%');
+  range.setAttribute('aria-valuetext',range.value+' percent wet');
+});
+</script></body></html>
